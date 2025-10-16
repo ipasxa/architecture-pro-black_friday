@@ -1,0 +1,398 @@
+<mxfile host="65bd71144e">
+    <diagram name="Stage-0" id="-H_mtQnk-PTXWXPvYvuk">
+        <mxGraphModel dx="873" dy="252" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="zA23MoTUsTF4_91t8viU-2" value="MongoDB" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" parent="1" vertex="1">
+                    <mxGeometry x="560" y="280" width="60" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="zA23MoTUsTF4_91t8viU-3" value="pymongo-api" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="360" y="290" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="zA23MoTUsTF4_91t8viU-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="zA23MoTUsTF4_91t8viU-3" target="zA23MoTUsTF4_91t8viU-2" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="0V70nJo_WDZ5IfCTGbX1" name="Stage 1">
+        <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="Qd_4uKL9KgM7O9l24QJr-10" style="edgeStyle=none;html=1;" edge="1" parent="1" source="Qd_4uKL9KgM7O9l24QJr-1" target="Qd_4uKL9KgM7O9l24QJr-7">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="Qd_4uKL9KgM7O9l24QJr-11" style="edgeStyle=none;html=1;" edge="1" parent="1" source="Qd_4uKL9KgM7O9l24QJr-1" target="Qd_4uKL9KgM7O9l24QJr-8">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="l7IZEQ6hgsMmQktvrqMi-3" style="edgeStyle=none;html=1;" edge="1" parent="1" source="Qd_4uKL9KgM7O9l24QJr-1" target="l7IZEQ6hgsMmQktvrqMi-2">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="Qd_4uKL9KgM7O9l24QJr-1" value="MongoDB router" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="1">
+                    <mxGeometry x="560" y="280" width="60" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="Qd_4uKL9KgM7O9l24QJr-2" value="pymongo-api" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="360" y="290" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="Qd_4uKL9KgM7O9l24QJr-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="Qd_4uKL9KgM7O9l24QJr-2" target="Qd_4uKL9KgM7O9l24QJr-1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="Qd_4uKL9KgM7O9l24QJr-7" value="MongoDB config server" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="1">
+                    <mxGeometry x="710" y="150" width="60" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="Qd_4uKL9KgM7O9l24QJr-8" value="MongoDB shard 1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="1">
+                    <mxGeometry x="710" y="280" width="60" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="l7IZEQ6hgsMmQktvrqMi-2" value="MongoDB shard 2" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="1">
+                    <mxGeometry x="710" y="410" width="60" height="80" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram name="Stage 2" id="HVJn1Tp0lKWxeDlXmRVH">
+        <mxGraphModel dx="2183" dy="1315" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="brmfBaKbvFtd0I_cakIu-0"/>
+                <mxCell id="brmfBaKbvFtd0I_cakIu-1" parent="brmfBaKbvFtd0I_cakIu-0"/>
+                <mxCell id="brmfBaKbvFtd0I_cakIu-2" style="edgeStyle=none;html=1;" parent="brmfBaKbvFtd0I_cakIu-1" source="brmfBaKbvFtd0I_cakIu-9" target="brmfBaKbvFtd0I_cakIu-12" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="brmfBaKbvFtd0I_cakIu-3" style="edgeStyle=none;html=1;" parent="brmfBaKbvFtd0I_cakIu-1" source="brmfBaKbvFtd0I_cakIu-9" target="brmfBaKbvFtd0I_cakIu-13" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="brmfBaKbvFtd0I_cakIu-4" style="edgeStyle=none;html=1;" parent="brmfBaKbvFtd0I_cakIu-1" source="brmfBaKbvFtd0I_cakIu-9" target="brmfBaKbvFtd0I_cakIu-14" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="brmfBaKbvFtd0I_cakIu-5" style="edgeStyle=none;html=1;" parent="brmfBaKbvFtd0I_cakIu-1" source="brmfBaKbvFtd0I_cakIu-9" target="brmfBaKbvFtd0I_cakIu-16" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="brmfBaKbvFtd0I_cakIu-6" style="edgeStyle=none;html=1;" parent="brmfBaKbvFtd0I_cakIu-1" source="brmfBaKbvFtd0I_cakIu-9" target="brmfBaKbvFtd0I_cakIu-15" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="brmfBaKbvFtd0I_cakIu-7" style="edgeStyle=none;html=1;" parent="brmfBaKbvFtd0I_cakIu-1" source="brmfBaKbvFtd0I_cakIu-9" target="brmfBaKbvFtd0I_cakIu-17" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="brmfBaKbvFtd0I_cakIu-8" style="edgeStyle=none;html=1;" parent="brmfBaKbvFtd0I_cakIu-1" source="brmfBaKbvFtd0I_cakIu-9" target="brmfBaKbvFtd0I_cakIu-18" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="brmfBaKbvFtd0I_cakIu-9" value="MongoDB router" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" parent="brmfBaKbvFtd0I_cakIu-1" vertex="1">
+                    <mxGeometry x="560" y="530" width="60" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="brmfBaKbvFtd0I_cakIu-10" value="pymongo-api" style="rounded=1;whiteSpace=wrap;html=1;" parent="brmfBaKbvFtd0I_cakIu-1" vertex="1">
+                    <mxGeometry x="360" y="540" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="brmfBaKbvFtd0I_cakIu-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" parent="brmfBaKbvFtd0I_cakIu-1" source="brmfBaKbvFtd0I_cakIu-10" target="brmfBaKbvFtd0I_cakIu-9" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="brmfBaKbvFtd0I_cakIu-12" value="MongoDB config server" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" parent="brmfBaKbvFtd0I_cakIu-1" vertex="1">
+                    <mxGeometry x="700" y="160" width="60" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="brmfBaKbvFtd0I_cakIu-13" value="MongoDB shard 1&lt;div&gt;replica 1&lt;/div&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" parent="brmfBaKbvFtd0I_cakIu-1" vertex="1">
+                    <mxGeometry x="700" y="290" width="60" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="brmfBaKbvFtd0I_cakIu-14" value="MongoDB&lt;div&gt;shard 2&lt;/div&gt;&lt;div&gt;replica 1&lt;/div&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" parent="brmfBaKbvFtd0I_cakIu-1" vertex="1">
+                    <mxGeometry x="700" y="690" width="60" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="brmfBaKbvFtd0I_cakIu-15" value="MongoDB shard 1&lt;div&gt;replica 3&lt;/div&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" parent="brmfBaKbvFtd0I_cakIu-1" vertex="1">
+                    <mxGeometry x="700" y="560" width="60" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="brmfBaKbvFtd0I_cakIu-16" value="MongoDB shard 1&lt;div&gt;replica 2&lt;/div&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" parent="brmfBaKbvFtd0I_cakIu-1" vertex="1">
+                    <mxGeometry x="700" y="420" width="60" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="brmfBaKbvFtd0I_cakIu-17" value="MongoDB&lt;div&gt;shard 2&lt;/div&gt;&lt;div&gt;replica 2&lt;/div&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" parent="brmfBaKbvFtd0I_cakIu-1" vertex="1">
+                    <mxGeometry x="700" y="820" width="60" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="brmfBaKbvFtd0I_cakIu-18" value="MongoDB&lt;div&gt;shard 2&lt;/div&gt;&lt;div&gt;replica 3&lt;/div&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" parent="brmfBaKbvFtd0I_cakIu-1" vertex="1">
+                    <mxGeometry x="700" y="950" width="60" height="80" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram name="Stage 3" id="D9KvkZ8-_v1hm8vhqX45">
+        <mxGraphModel dx="873" dy="526" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="paki6UXgwFIfHElsqhIR-0"/>
+                <mxCell id="paki6UXgwFIfHElsqhIR-1" parent="paki6UXgwFIfHElsqhIR-0"/>
+                <mxCell id="paki6UXgwFIfHElsqhIR-2" style="edgeStyle=none;html=1;" parent="paki6UXgwFIfHElsqhIR-1" source="paki6UXgwFIfHElsqhIR-9" target="paki6UXgwFIfHElsqhIR-12" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="paki6UXgwFIfHElsqhIR-3" style="edgeStyle=none;html=1;" parent="paki6UXgwFIfHElsqhIR-1" source="paki6UXgwFIfHElsqhIR-9" target="paki6UXgwFIfHElsqhIR-13" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="paki6UXgwFIfHElsqhIR-4" style="edgeStyle=none;html=1;" parent="paki6UXgwFIfHElsqhIR-1" source="paki6UXgwFIfHElsqhIR-9" target="paki6UXgwFIfHElsqhIR-14" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="paki6UXgwFIfHElsqhIR-5" style="edgeStyle=none;html=1;" parent="paki6UXgwFIfHElsqhIR-1" source="paki6UXgwFIfHElsqhIR-9" target="paki6UXgwFIfHElsqhIR-16" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="paki6UXgwFIfHElsqhIR-6" style="edgeStyle=none;html=1;" parent="paki6UXgwFIfHElsqhIR-1" source="paki6UXgwFIfHElsqhIR-9" target="paki6UXgwFIfHElsqhIR-15" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="paki6UXgwFIfHElsqhIR-7" style="edgeStyle=none;html=1;" parent="paki6UXgwFIfHElsqhIR-1" source="paki6UXgwFIfHElsqhIR-9" target="paki6UXgwFIfHElsqhIR-17" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="paki6UXgwFIfHElsqhIR-8" style="edgeStyle=none;html=1;" parent="paki6UXgwFIfHElsqhIR-1" source="paki6UXgwFIfHElsqhIR-9" target="paki6UXgwFIfHElsqhIR-18" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="paki6UXgwFIfHElsqhIR-9" value="MongoDB router" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" parent="paki6UXgwFIfHElsqhIR-1" vertex="1">
+                    <mxGeometry x="240" y="410" width="60" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="O6c2vzZ-OFI5KM5BvLb7-5" style="edgeStyle=none;html=1;" parent="paki6UXgwFIfHElsqhIR-1" source="paki6UXgwFIfHElsqhIR-10" target="paki6UXgwFIfHElsqhIR-9" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="paki6UXgwFIfHElsqhIR-10" value="pymongo-api" style="rounded=1;whiteSpace=wrap;html=1;" parent="paki6UXgwFIfHElsqhIR-1" vertex="1">
+                    <mxGeometry x="40" y="540" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="paki6UXgwFIfHElsqhIR-12" value="MongoDB config server" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" parent="paki6UXgwFIfHElsqhIR-1" vertex="1">
+                    <mxGeometry x="380" y="40" width="60" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="paki6UXgwFIfHElsqhIR-13" value="MongoDB shard 1&lt;div&gt;replica 1&lt;/div&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" parent="paki6UXgwFIfHElsqhIR-1" vertex="1">
+                    <mxGeometry x="380" y="170" width="60" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="paki6UXgwFIfHElsqhIR-14" value="MongoDB&lt;div&gt;shard 2&lt;/div&gt;&lt;div&gt;replica 1&lt;/div&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" parent="paki6UXgwFIfHElsqhIR-1" vertex="1">
+                    <mxGeometry x="380" y="570" width="60" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="paki6UXgwFIfHElsqhIR-15" value="MongoDB shard 1&lt;div&gt;replica 3&lt;/div&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" parent="paki6UXgwFIfHElsqhIR-1" vertex="1">
+                    <mxGeometry x="380" y="440" width="60" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="paki6UXgwFIfHElsqhIR-16" value="MongoDB shard 1&lt;div&gt;replica 2&lt;/div&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" parent="paki6UXgwFIfHElsqhIR-1" vertex="1">
+                    <mxGeometry x="380" y="300" width="60" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="paki6UXgwFIfHElsqhIR-17" value="MongoDB&lt;div&gt;shard 2&lt;/div&gt;&lt;div&gt;replica 2&lt;/div&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" parent="paki6UXgwFIfHElsqhIR-1" vertex="1">
+                    <mxGeometry x="380" y="700" width="60" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="paki6UXgwFIfHElsqhIR-18" value="MongoDB&lt;div&gt;shard 2&lt;/div&gt;&lt;div&gt;replica 3&lt;/div&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" parent="paki6UXgwFIfHElsqhIR-1" vertex="1">
+                    <mxGeometry x="380" y="830" width="60" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="O6c2vzZ-OFI5KM5BvLb7-2" value="Redis Cache" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" parent="paki6UXgwFIfHElsqhIR-1" vertex="1">
+                    <mxGeometry x="240" y="700" width="60" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="O6c2vzZ-OFI5KM5BvLb7-3" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" parent="paki6UXgwFIfHElsqhIR-1" source="paki6UXgwFIfHElsqhIR-10" target="O6c2vzZ-OFI5KM5BvLb7-2" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram name="Task 5" id="oH2-YOFCqfY8vYhBYVdm">
+        <mxGraphModel dx="1455" dy="877" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="UngD8vcPrgA7ZSjWF3vV-0"/>
+                <mxCell id="UngD8vcPrgA7ZSjWF3vV-1" parent="UngD8vcPrgA7ZSjWF3vV-0"/>
+                <mxCell id="UngD8vcPrgA7ZSjWF3vV-2" style="edgeStyle=none;html=1;" edge="1" parent="UngD8vcPrgA7ZSjWF3vV-1" source="UngD8vcPrgA7ZSjWF3vV-9" target="UngD8vcPrgA7ZSjWF3vV-12">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="UngD8vcPrgA7ZSjWF3vV-3" style="edgeStyle=none;html=1;" edge="1" parent="UngD8vcPrgA7ZSjWF3vV-1" source="UngD8vcPrgA7ZSjWF3vV-9" target="UngD8vcPrgA7ZSjWF3vV-13">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="UngD8vcPrgA7ZSjWF3vV-4" style="edgeStyle=none;html=1;" edge="1" parent="UngD8vcPrgA7ZSjWF3vV-1" source="UngD8vcPrgA7ZSjWF3vV-9" target="UngD8vcPrgA7ZSjWF3vV-14">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="UngD8vcPrgA7ZSjWF3vV-5" style="edgeStyle=none;html=1;" edge="1" parent="UngD8vcPrgA7ZSjWF3vV-1" source="UngD8vcPrgA7ZSjWF3vV-9" target="UngD8vcPrgA7ZSjWF3vV-16">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="UngD8vcPrgA7ZSjWF3vV-6" style="edgeStyle=none;html=1;" edge="1" parent="UngD8vcPrgA7ZSjWF3vV-1" source="UngD8vcPrgA7ZSjWF3vV-9" target="UngD8vcPrgA7ZSjWF3vV-15">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="UngD8vcPrgA7ZSjWF3vV-7" style="edgeStyle=none;html=1;" edge="1" parent="UngD8vcPrgA7ZSjWF3vV-1" source="UngD8vcPrgA7ZSjWF3vV-9" target="UngD8vcPrgA7ZSjWF3vV-17">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="UngD8vcPrgA7ZSjWF3vV-8" style="edgeStyle=none;html=1;" edge="1" parent="UngD8vcPrgA7ZSjWF3vV-1" source="UngD8vcPrgA7ZSjWF3vV-9" target="UngD8vcPrgA7ZSjWF3vV-18">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="UngD8vcPrgA7ZSjWF3vV-9" value="MongoDB router" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="UngD8vcPrgA7ZSjWF3vV-1">
+                    <mxGeometry x="560" y="410" width="60" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="UngD8vcPrgA7ZSjWF3vV-10" style="edgeStyle=none;html=1;" edge="1" parent="UngD8vcPrgA7ZSjWF3vV-1" source="UngD8vcPrgA7ZSjWF3vV-11" target="UngD8vcPrgA7ZSjWF3vV-9">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="mSy7m3vZYnyJGRp0gFFw-9" style="edgeStyle=none;html=1;" edge="1" parent="UngD8vcPrgA7ZSjWF3vV-1" source="UngD8vcPrgA7ZSjWF3vV-11" target="mSy7m3vZYnyJGRp0gFFw-4">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="UngD8vcPrgA7ZSjWF3vV-11" value="pymongo-api" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="UngD8vcPrgA7ZSjWF3vV-1">
+                    <mxGeometry x="360" y="420" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="UngD8vcPrgA7ZSjWF3vV-12" value="MongoDB config server" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="UngD8vcPrgA7ZSjWF3vV-1">
+                    <mxGeometry x="700" y="40" width="60" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="UngD8vcPrgA7ZSjWF3vV-13" value="MongoDB shard 1&lt;div&gt;replica 1&lt;/div&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="UngD8vcPrgA7ZSjWF3vV-1">
+                    <mxGeometry x="700" y="170" width="60" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="UngD8vcPrgA7ZSjWF3vV-14" value="MongoDB&lt;div&gt;shard 2&lt;/div&gt;&lt;div&gt;replica 1&lt;/div&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="UngD8vcPrgA7ZSjWF3vV-1">
+                    <mxGeometry x="700" y="570" width="60" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="UngD8vcPrgA7ZSjWF3vV-15" value="MongoDB shard 1&lt;div&gt;replica 3&lt;/div&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="UngD8vcPrgA7ZSjWF3vV-1">
+                    <mxGeometry x="700" y="440" width="60" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="UngD8vcPrgA7ZSjWF3vV-16" value="MongoDB shard 1&lt;div&gt;replica 2&lt;/div&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="UngD8vcPrgA7ZSjWF3vV-1">
+                    <mxGeometry x="700" y="300" width="60" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="UngD8vcPrgA7ZSjWF3vV-17" value="MongoDB&lt;div&gt;shard 2&lt;/div&gt;&lt;div&gt;replica 2&lt;/div&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="UngD8vcPrgA7ZSjWF3vV-1">
+                    <mxGeometry x="700" y="700" width="60" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="UngD8vcPrgA7ZSjWF3vV-18" value="MongoDB&lt;div&gt;shard 2&lt;/div&gt;&lt;div&gt;replica 3&lt;/div&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="UngD8vcPrgA7ZSjWF3vV-1">
+                    <mxGeometry x="700" y="830" width="60" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="UngD8vcPrgA7ZSjWF3vV-19" value="Redis Cache" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="UngD8vcPrgA7ZSjWF3vV-1">
+                    <mxGeometry x="560" y="700" width="60" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="UngD8vcPrgA7ZSjWF3vV-20" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="UngD8vcPrgA7ZSjWF3vV-1" source="UngD8vcPrgA7ZSjWF3vV-11" target="UngD8vcPrgA7ZSjWF3vV-19">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="mSy7m3vZYnyJGRp0gFFw-1" style="edgeStyle=none;html=1;" edge="1" parent="UngD8vcPrgA7ZSjWF3vV-1" source="mSy7m3vZYnyJGRp0gFFw-0" target="UngD8vcPrgA7ZSjWF3vV-9">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="mSy7m3vZYnyJGRp0gFFw-2" style="edgeStyle=none;html=1;" edge="1" parent="UngD8vcPrgA7ZSjWF3vV-1" source="mSy7m3vZYnyJGRp0gFFw-0" target="UngD8vcPrgA7ZSjWF3vV-19">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="mSy7m3vZYnyJGRp0gFFw-10" style="edgeStyle=none;html=1;" edge="1" parent="UngD8vcPrgA7ZSjWF3vV-1" source="mSy7m3vZYnyJGRp0gFFw-0" target="mSy7m3vZYnyJGRp0gFFw-4">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="mSy7m3vZYnyJGRp0gFFw-0" value="pymongo-api" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="UngD8vcPrgA7ZSjWF3vV-1">
+                    <mxGeometry x="360" y="710" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="mSy7m3vZYnyJGRp0gFFw-5" style="edgeStyle=none;html=1;" edge="1" parent="UngD8vcPrgA7ZSjWF3vV-1" source="mSy7m3vZYnyJGRp0gFFw-3" target="UngD8vcPrgA7ZSjWF3vV-11">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="mSy7m3vZYnyJGRp0gFFw-6" style="edgeStyle=none;html=1;" edge="1" parent="UngD8vcPrgA7ZSjWF3vV-1" source="mSy7m3vZYnyJGRp0gFFw-3" target="mSy7m3vZYnyJGRp0gFFw-0">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="mSy7m3vZYnyJGRp0gFFw-7" style="edgeStyle=none;html=1;" edge="1" parent="UngD8vcPrgA7ZSjWF3vV-1" source="mSy7m3vZYnyJGRp0gFFw-3" target="mSy7m3vZYnyJGRp0gFFw-4">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="mSy7m3vZYnyJGRp0gFFw-3" value="API Gateway" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="UngD8vcPrgA7ZSjWF3vV-1">
+                    <mxGeometry x="160" y="420" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="mSy7m3vZYnyJGRp0gFFw-4" value="Consul" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="UngD8vcPrgA7ZSjWF3vV-1">
+                    <mxGeometry x="160" y="710" width="120" height="60" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram name="Task 6" id="fKcqdG4gIv-aSqGS1Gh4">
+        <mxGraphModel dx="1731" dy="751" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="zwENeMcf5SjwiYzK2W2B-0"/>
+                <mxCell id="zwENeMcf5SjwiYzK2W2B-1" parent="zwENeMcf5SjwiYzK2W2B-0"/>
+                <mxCell id="0OIDNIQYo0V6QDezxS0y-5" value="Location 1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;" vertex="1" parent="zwENeMcf5SjwiYzK2W2B-1">
+                    <mxGeometry x="-250" y="225" width="270" height="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="0OIDNIQYo0V6QDezxS0y-4" value="Location N" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;" vertex="1" parent="zwENeMcf5SjwiYzK2W2B-1">
+                    <mxGeometry x="-250" y="515" width="270" height="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="zwENeMcf5SjwiYzK2W2B-2" style="edgeStyle=none;html=1;" edge="1" parent="zwENeMcf5SjwiYzK2W2B-1" source="zwENeMcf5SjwiYzK2W2B-9" target="zwENeMcf5SjwiYzK2W2B-13">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="zwENeMcf5SjwiYzK2W2B-3" style="edgeStyle=none;html=1;" edge="1" parent="zwENeMcf5SjwiYzK2W2B-1" source="zwENeMcf5SjwiYzK2W2B-9" target="zwENeMcf5SjwiYzK2W2B-14">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="zwENeMcf5SjwiYzK2W2B-4" style="edgeStyle=none;html=1;" edge="1" parent="zwENeMcf5SjwiYzK2W2B-1" source="zwENeMcf5SjwiYzK2W2B-9" target="zwENeMcf5SjwiYzK2W2B-15">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="zwENeMcf5SjwiYzK2W2B-5" style="edgeStyle=none;html=1;" edge="1" parent="zwENeMcf5SjwiYzK2W2B-1" source="zwENeMcf5SjwiYzK2W2B-9" target="zwENeMcf5SjwiYzK2W2B-17">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="zwENeMcf5SjwiYzK2W2B-6" style="edgeStyle=none;html=1;" edge="1" parent="zwENeMcf5SjwiYzK2W2B-1" source="zwENeMcf5SjwiYzK2W2B-9" target="zwENeMcf5SjwiYzK2W2B-16">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="zwENeMcf5SjwiYzK2W2B-7" style="edgeStyle=none;html=1;" edge="1" parent="zwENeMcf5SjwiYzK2W2B-1" source="zwENeMcf5SjwiYzK2W2B-9" target="zwENeMcf5SjwiYzK2W2B-18">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="zwENeMcf5SjwiYzK2W2B-8" style="edgeStyle=none;html=1;" edge="1" parent="zwENeMcf5SjwiYzK2W2B-1" source="zwENeMcf5SjwiYzK2W2B-9" target="zwENeMcf5SjwiYzK2W2B-19">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="zwENeMcf5SjwiYzK2W2B-9" value="MongoDB router" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="zwENeMcf5SjwiYzK2W2B-1">
+                    <mxGeometry x="560" y="410" width="60" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="zwENeMcf5SjwiYzK2W2B-10" style="edgeStyle=none;html=1;" edge="1" parent="zwENeMcf5SjwiYzK2W2B-1" source="zwENeMcf5SjwiYzK2W2B-12" target="zwENeMcf5SjwiYzK2W2B-9">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="zwENeMcf5SjwiYzK2W2B-11" style="edgeStyle=none;html=1;" edge="1" parent="zwENeMcf5SjwiYzK2W2B-1" source="zwENeMcf5SjwiYzK2W2B-12" target="zwENeMcf5SjwiYzK2W2B-30">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="zwENeMcf5SjwiYzK2W2B-12" value="pymongo-api" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="zwENeMcf5SjwiYzK2W2B-1">
+                    <mxGeometry x="360" y="420" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="zwENeMcf5SjwiYzK2W2B-13" value="MongoDB config server" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="zwENeMcf5SjwiYzK2W2B-1">
+                    <mxGeometry x="700" y="40" width="60" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="zwENeMcf5SjwiYzK2W2B-14" value="MongoDB shard 1&lt;div&gt;replica 1&lt;/div&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="zwENeMcf5SjwiYzK2W2B-1">
+                    <mxGeometry x="700" y="170" width="60" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="zwENeMcf5SjwiYzK2W2B-15" value="MongoDB&lt;div&gt;shard 2&lt;/div&gt;&lt;div&gt;replica 1&lt;/div&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="zwENeMcf5SjwiYzK2W2B-1">
+                    <mxGeometry x="700" y="570" width="60" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="zwENeMcf5SjwiYzK2W2B-16" value="MongoDB shard 1&lt;div&gt;replica 3&lt;/div&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="zwENeMcf5SjwiYzK2W2B-1">
+                    <mxGeometry x="700" y="440" width="60" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="zwENeMcf5SjwiYzK2W2B-17" value="MongoDB shard 1&lt;div&gt;replica 2&lt;/div&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="zwENeMcf5SjwiYzK2W2B-1">
+                    <mxGeometry x="700" y="300" width="60" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="zwENeMcf5SjwiYzK2W2B-18" value="MongoDB&lt;div&gt;shard 2&lt;/div&gt;&lt;div&gt;replica 2&lt;/div&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="zwENeMcf5SjwiYzK2W2B-1">
+                    <mxGeometry x="700" y="700" width="60" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="zwENeMcf5SjwiYzK2W2B-19" value="MongoDB&lt;div&gt;shard 2&lt;/div&gt;&lt;div&gt;replica 3&lt;/div&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="zwENeMcf5SjwiYzK2W2B-1">
+                    <mxGeometry x="700" y="830" width="60" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="zwENeMcf5SjwiYzK2W2B-20" value="Redis Cache" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="zwENeMcf5SjwiYzK2W2B-1">
+                    <mxGeometry x="560" y="700" width="60" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="zwENeMcf5SjwiYzK2W2B-21" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="zwENeMcf5SjwiYzK2W2B-1" source="zwENeMcf5SjwiYzK2W2B-12" target="zwENeMcf5SjwiYzK2W2B-20">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="zwENeMcf5SjwiYzK2W2B-22" style="edgeStyle=none;html=1;" edge="1" parent="zwENeMcf5SjwiYzK2W2B-1" source="zwENeMcf5SjwiYzK2W2B-25" target="zwENeMcf5SjwiYzK2W2B-9">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="zwENeMcf5SjwiYzK2W2B-23" style="edgeStyle=none;html=1;" edge="1" parent="zwENeMcf5SjwiYzK2W2B-1" source="zwENeMcf5SjwiYzK2W2B-25" target="zwENeMcf5SjwiYzK2W2B-20">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="zwENeMcf5SjwiYzK2W2B-24" style="edgeStyle=none;html=1;" edge="1" parent="zwENeMcf5SjwiYzK2W2B-1" source="zwENeMcf5SjwiYzK2W2B-25" target="zwENeMcf5SjwiYzK2W2B-30">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="zwENeMcf5SjwiYzK2W2B-25" value="pymongo-api" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="zwENeMcf5SjwiYzK2W2B-1">
+                    <mxGeometry x="360" y="710" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="zwENeMcf5SjwiYzK2W2B-26" style="edgeStyle=none;html=1;" edge="1" parent="zwENeMcf5SjwiYzK2W2B-1" source="zwENeMcf5SjwiYzK2W2B-29" target="zwENeMcf5SjwiYzK2W2B-12">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="zwENeMcf5SjwiYzK2W2B-27" style="edgeStyle=none;html=1;" edge="1" parent="zwENeMcf5SjwiYzK2W2B-1" source="zwENeMcf5SjwiYzK2W2B-29" target="zwENeMcf5SjwiYzK2W2B-25">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="zwENeMcf5SjwiYzK2W2B-28" style="edgeStyle=none;html=1;" edge="1" parent="zwENeMcf5SjwiYzK2W2B-1" source="zwENeMcf5SjwiYzK2W2B-29" target="zwENeMcf5SjwiYzK2W2B-30">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="zwENeMcf5SjwiYzK2W2B-29" value="API Gateway" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="zwENeMcf5SjwiYzK2W2B-1">
+                    <mxGeometry x="160" y="420" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="zwENeMcf5SjwiYzK2W2B-30" value="Consul" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="zwENeMcf5SjwiYzK2W2B-1">
+                    <mxGeometry x="160" y="710" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="0OIDNIQYo0V6QDezxS0y-7" style="edgeStyle=none;html=1;" edge="1" parent="zwENeMcf5SjwiYzK2W2B-1" source="0OIDNIQYo0V6QDezxS0y-0" target="0OIDNIQYo0V6QDezxS0y-2">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="0OIDNIQYo0V6QDezxS0y-0" value="Actor" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="zwENeMcf5SjwiYzK2W2B-1">
+                    <mxGeometry x="-220" y="275" width="30" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="0OIDNIQYo0V6QDezxS0y-9" style="edgeStyle=none;html=1;" edge="1" parent="zwENeMcf5SjwiYzK2W2B-1" source="0OIDNIQYo0V6QDezxS0y-1" target="0OIDNIQYo0V6QDezxS0y-3">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="0OIDNIQYo0V6QDezxS0y-1" value="Actor" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="zwENeMcf5SjwiYzK2W2B-1">
+                    <mxGeometry x="-220" y="565" width="30" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="0OIDNIQYo0V6QDezxS0y-8" style="edgeStyle=none;html=1;" edge="1" parent="zwENeMcf5SjwiYzK2W2B-1" source="0OIDNIQYo0V6QDezxS0y-2" target="zwENeMcf5SjwiYzK2W2B-29">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="0OIDNIQYo0V6QDezxS0y-2" value="CDN" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;" vertex="1" parent="zwENeMcf5SjwiYzK2W2B-1">
+                    <mxGeometry x="-120" y="265" width="120" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="0OIDNIQYo0V6QDezxS0y-11" style="edgeStyle=none;html=1;" edge="1" parent="zwENeMcf5SjwiYzK2W2B-1" source="0OIDNIQYo0V6QDezxS0y-3" target="zwENeMcf5SjwiYzK2W2B-29">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="0OIDNIQYo0V6QDezxS0y-3" value="CDN" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;" vertex="1" parent="zwENeMcf5SjwiYzK2W2B-1">
+                    <mxGeometry x="-110" y="555" width="120" height="80" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
